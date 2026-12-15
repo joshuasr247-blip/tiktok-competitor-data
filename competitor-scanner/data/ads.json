@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-14",
+  "last_run": "2026-12-15",
   "ads": [
     {
       "id": "tt_7645145109129973000",
@@ -135,6 +135,31 @@
       ],
       "created_at": "2026-06-01",
       "scraped_at": "2026-06-24"
+    },
+    {
+      "id": "tt_7675140606477339934",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@lumii.us/video/7675140606477339934",
+      "caption": "my favorite iron steam, get yours now \"Shop link in bio\"\n#fyp AURINKO #tiktokshop #tiktokmademebuyit #amazonfinds #ironsteamer ",
+      "hook": "my favorite iron steam, get yours now \"Shop link in bio\"",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "lumii.us",
+      "views": 6600000,
+      "likes": 246200,
+      "comments": 4723,
+      "shares": 20300,
+      "thumbnail": "",
+      "hashtags": [
+        "fyp",
+        "tiktokshop",
+        "tiktokmademebuyit",
+        "amazonfinds",
+        "ironsteamer",
+        "producttok"
+      ],
+      "created_at": "2026-08-17",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7484626454127447318",
@@ -426,8 +451,8 @@
       "author": "iphonnation",
       "views": 3100000,
       "likes": 45600,
-      "comments": 183,
-      "shares": 4313,
+      "comments": 187,
+      "shares": 4316,
       "thumbnail": "",
       "hashtags": [
         "whatsapptips",
@@ -436,7 +461,7 @@
         "appextension"
       ],
       "created_at": "2025-03-17",
-      "scraped_at": "2026-08-15"
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7620509916880506125",
@@ -490,7 +515,7 @@
       "author": "mytechrehab",
       "views": 3000000,
       "likes": 130900,
-      "comments": 2767,
+      "comments": 2840,
       "shares": 11300,
       "thumbnail": "",
       "hashtags": [
@@ -503,7 +528,7 @@
         "techtok"
       ],
       "created_at": "2022-02-25",
-      "scraped_at": "2026-11-15"
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7310655350519139630",
@@ -552,6 +577,31 @@
       ],
       "created_at": "2021-08-31",
       "scraped_at": "2026-07-20"
+    },
+    {
+      "id": "tt_7559647618528333070",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@kelseyohcriner/video/7559647618528333070",
+      "caption": "this app literally made my whole to-do list in 30 seconds. try it out today!  \n\n#MacaronAI #ProductivityApp #AestheticRoutine #ToDoList #AItools",
+      "hook": "this app literally made my whole to-do list in 30 seconds",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "kelseyohcriner",
+      "views": 2800000,
+      "likes": 27400,
+      "comments": 32,
+      "shares": 236,
+      "thumbnail": "",
+      "hashtags": [
+        "macaronai",
+        "productivityapp",
+        "aestheticroutine",
+        "todolist",
+        "aitools",
+        "appoftheday"
+      ],
+      "created_at": "2025-10-10",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7614714980390276366",
@@ -686,6 +736,57 @@
       ],
       "created_at": "2026-04-26",
       "scraped_at": "2026-07-22"
+    },
+    {
+      "id": "tt_7691667846107008264",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@aii.japan/video/7691667846107008264",
+      "caption": "3 useful apps to download before your trip to Japan 👀\n\n🧡 Flush\nQuickly find public restrooms nearby while exploring Japan. A lifesaver when you’re in an unfamiliar area! 🚻\n\n🧡 Kuli Kuli ( @kulikuli__)\nTranslate menus, signs, receipts, museum information, temple signs, and even omikuji. It’s basically a little Japan guide in your pocket.\n\n🧡 GO Taxi\nOne of the go-to taxi apps in Japan. Super convenient when you need to get somewhere quickly. 🚕\n\nSave this for your next Japan trip:)\n\n#japantravel #japanesegirl #japanesegirl #japanese #japantraveltips ",
+      "hook": "3 useful apps to download before your trip to Japan 👀",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "aii.japan",
+      "views": 2200000,
+      "likes": 211800,
+      "comments": 426,
+      "shares": 29400,
+      "thumbnail": "",
+      "hashtags": [
+        "japantravel",
+        "japanesegirl",
+        "japanesegirl",
+        "japanese",
+        "japantraveltips",
+        "appoftheday"
+      ],
+      "created_at": "2026-10-01",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "id": "tt_7404783083842587937",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@lluna_vaporcomb/video/7404783083842587937",
+      "caption": "Link in Bio! 🔗🐾\n\nGet it now, the best vapor hair comb for pets in 2024 😻🙌🫧\n\n#petproducts #dogs #cats #tiktokmademebuyit #viral #fyp ",
+      "hook": "Link in Bio",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "lluna_vaporcomb",
+      "views": 2000000,
+      "likes": 83800,
+      "comments": 6076,
+      "shares": 13400,
+      "thumbnail": "",
+      "hashtags": [
+        "petproducts",
+        "dogs",
+        "cats",
+        "tiktokmademebuyit",
+        "viral",
+        "fyp",
+        "producttok"
+      ],
+      "created_at": "2024-08-19",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7271252412856290561",
@@ -1109,6 +1210,57 @@
       "scraped_at": "2026-06-24"
     },
     {
+      "id": "tt_7635655316461473042",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@_chrisasante/video/7635655316461473042",
+      "caption": "Here is an Android app that YOU NEED to have installed! SEAL is a really good app to download video and audio from different platforms!\n\n1. SEAL\n\nThis app is available through Github. If you search it through there, you’ll be able to download it!\n#androidapps #samsung #android #hiddengem #techtok ",
+      "hook": "Here is an Android app that YOU NEED to have installed",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "_chrisasante",
+      "views": 1400000,
+      "likes": 99900,
+      "comments": 477,
+      "shares": 4356,
+      "thumbnail": "",
+      "hashtags": [
+        "androidapps",
+        "samsung",
+        "android",
+        "hiddengem",
+        "techtok",
+        "appoftheday"
+      ],
+      "created_at": "2026-05-03",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "id": "tt_7374430314946432302",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@teacher.gidget/video/7374430314946432302",
+      "caption": "I dis away with daily journals and daily planners. Googlekeep is a list making app that i can add things to randomly and it looks cute- qhixh is important to me. #googlekeep #dailyplanner #dailyjournal #dailycalendar #howto #googlesweet ",
+      "hook": "I dis away with daily journals and daily planners",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "teacher.gidget",
+      "views": 1400000,
+      "likes": 59600,
+      "comments": 465,
+      "shares": 4535,
+      "thumbnail": "",
+      "hashtags": [
+        "googlekeep",
+        "dailyplanner",
+        "dailyjournal",
+        "dailycalendar",
+        "howto",
+        "googlesweet",
+        "appoftheday"
+      ],
+      "created_at": "2024-05-29",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7247295323272400133",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@enc0re_db/video/7247295323272400133",
@@ -1294,31 +1446,6 @@
       ],
       "created_at": "2026-01-09",
       "scraped_at": "2026-06-03"
-    },
-    {
-      "id": "tt_7635655316461473042",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@_chrisasante/video/7635655316461473042",
-      "caption": "Here is an Android app that YOU NEED to have installed! SEAL is a really good app to download video and audio from different platforms!\n\n1. SEAL\n\nThis app is available through Github. If you search it through there, you’ll be able to download it!\n#androidapps #samsung #android #hiddengem #techtok ",
-      "hook": "Here is an Android app that YOU NEED to have installed",
-      "hook_label": "OTHER",
-      "has_product": true,
-      "author": "_chrisasante",
-      "views": 1000000,
-      "likes": 80400,
-      "comments": 403,
-      "shares": 3461,
-      "thumbnail": "",
-      "hashtags": [
-        "androidapps",
-        "samsung",
-        "android",
-        "hiddengem",
-        "techtok",
-        "appoftheday"
-      ],
-      "created_at": "2026-05-03",
-      "scraped_at": "2026-06-24"
     },
     {
       "id": "tt_7580058030817955103",
@@ -1554,6 +1681,33 @@
       "scraped_at": "2026-07-28"
     },
     {
+      "id": "tt_7504684840424394002",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@harrisonniap/video/7504684840424394002",
+      "caption": "Comment “wind” for the link 💨✨\n\nI review a lot of tech in this space, and only those with great quality and function make the cut, but there are some that are truly top of the line — and the JisuLife Ultra 2 is one of them.\n\nHow can a portable fan be such a game changer??? Before this, I didn’t even know whether I needed a portable fan in my life, but the JisuLife Ultra 2 *blew* my mind — the premium aluminium build, strong wind speeds, and product design is just outstanding. 😮‍💨\n\nLet’s talk about the design itself — the 100 level adjustable wind settings and super strong wind speed (up to ",
+      "hook": "Comment “wind” for the link 💨✨",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "harrisonniap",
+      "views": 902200,
+      "likes": 39000,
+      "comments": 259,
+      "shares": 4636,
+      "thumbnail": "",
+      "hashtags": [
+        "jisulife",
+        "jisulifeultra2",
+        "handheldfan",
+        "tech",
+        "unboxing",
+        "techreview",
+        "portablefan",
+        "producttok"
+      ],
+      "created_at": "2025-05-15",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7705095454899408142",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@claudiaa.home/video/7705095454899408142",
@@ -1656,6 +1810,94 @@
       "scraped_at": "2026-07-24"
     },
     {
+      "id": "tt_7420091773810183455",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@chinauniquefinds/video/7420091773810183455",
+      "caption": "Buy directly from us as your trusted Chinese source, for unbeatable prices and fast shipping!\n\nUpgrade your kitchen and bathroom with this Automatic Soap Dispenser. Featuring an intelligent sensor, it automatically dispenses dishwashing liquid or hand soap with a simple wave of your hand, ensuring a hands-free and hygienic experience. Perfect for busy households, it keeps your countertops clean and free from spills, making washing dishes and hands easier than ever.\n\nWith its sleek design and smart technology, this dispenser is ideal for kitchens, bathrooms, or anywhere you need a quick and eas",
+      "hook": "Buy directly from us as your trusted Chinese source, for unbeatable prices and fast shipping",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "chinauniquefinds",
+      "views": 856900,
+      "likes": 10600,
+      "comments": 450,
+      "shares": 15000,
+      "thumbnail": "",
+      "hashtags": [
+        "goodstuff",
+        "goodthings",
+        "homehacks",
+        "householditems",
+        "useful",
+        "learnontiktok",
+        "tiktokmademebuylt",
+        "fyp",
+        "foryou",
+        "usa",
+        "tiktokmademebuylt",
+        "viral",
+        "trending",
+        "amazonfinds",
+        "amazonfba",
+        "shopifystore",
+        "dropshipping",
+        "winningproducts",
+        "2024",
+        "trendingproducts",
+        "shopify",
+        "amazon",
+        "amazonfinds",
+        "amazonmusthaves",
+        "walmart",
+        "satisfication",
+        "brain",
+        "amazonfinds",
+        "homeinspiration",
+        "instahome",
+        "homegoods",
+        "homeaccessories",
+        "homeideas",
+        "founditonamazon",
+        "amazonhome",
+        "buydirect",
+        "buyfromchina",
+        "buyfromfactory",
+        "bulkpurchasing",
+        "trending",
+        "buyfromsupplier",
+        "supplier",
+        "chinasupplier",
+        "chinesesupplier",
+        "shipfromchina",
+        "buynow",
+        "ordernow",
+        "smarthomegadgets",
+        "kitchenhacks",
+        "techinnovation",
+        "handsfreelife",
+        "homeessentials",
+        "automaticdispenser",
+        "cleanliving",
+        "kitchentech",
+        "modernliving",
+        "hygienefirst",
+        "smartdevices",
+        "convenienceathome",
+        "homeupgrade",
+        "cleankitchen",
+        "smartcleaning",
+        "gadgetlovers",
+        "techforhome",
+        "innovativedesign",
+        "homeautomation",
+        "trendingtech",
+        "hadalaborayaglow",
+        "producttok"
+      ],
+      "created_at": "2024-09-29",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7643077738982575380",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@thehidden_lore/video/7643077738982575380",
@@ -1678,6 +1920,29 @@
       ],
       "created_at": "2026-05-23",
       "scraped_at": "2026-06-28"
+    },
+    {
+      "id": "tt_7596610684067040530",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@quick.cleannn/video/7596610684067040530",
+      "caption": "You HAVE to have it 🔥⚡️ LINK IN BIO 📌 #tiktokmademebuyit #viralproducts #newproduct ",
+      "hook": "You HAVE to have it 🔥⚡️ LINK IN BIO 📌 #tiktokmademebuyit #viralproducts #newproduct",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "quick.cleannn",
+      "views": 823200,
+      "likes": 41200,
+      "comments": 2105,
+      "shares": 5650,
+      "thumbnail": "",
+      "hashtags": [
+        "tiktokmademebuyit",
+        "viralproducts",
+        "newproduct",
+        "producttok"
+      ],
+      "created_at": "2026-01-18",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_6874319052202937606",
@@ -1861,29 +2126,6 @@
       "scraped_at": "2026-11-15"
     },
     {
-      "id": "tt_7596610684067040530",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@quick.cleannn/video/7596610684067040530",
-      "caption": "You HAVE to have it 🔥⚡️ LINK IN BIO 📌 #tiktokmademebuyit #viralproducts #newproduct ",
-      "hook": "You HAVE to have it 🔥⚡️ LINK IN BIO 📌 #tiktokmademebuyit #viralproducts #newproduct",
-      "hook_label": "OTHER",
-      "has_product": true,
-      "author": "quick.cleannn",
-      "views": 742000,
-      "likes": 37000,
-      "comments": 1870,
-      "shares": 5073,
-      "thumbnail": "",
-      "hashtags": [
-        "tiktokmademebuyit",
-        "viralproducts",
-        "newproduct",
-        "producttok"
-      ],
-      "created_at": "2026-01-18",
-      "scraped_at": "2026-11-15"
-    },
-    {
       "id": "tt_7414872124491386119",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@bisalchowdhury16/video/7414872124491386119",
@@ -1892,10 +2134,10 @@
       "hook_label": "OTHER",
       "has_product": true,
       "author": "bisalchowdhury16",
-      "views": 730600,
-      "likes": 30700,
+      "views": 738400,
+      "likes": 30800,
       "comments": 155,
-      "shares": 685,
+      "shares": 703,
       "thumbnail": "",
       "hashtags": [
         "phonelocker",
@@ -1909,7 +2151,7 @@
         "appoftheday"
       ],
       "created_at": "2024-09-15",
-      "scraped_at": "2026-06-14"
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7641139292538129671",
@@ -2646,6 +2888,31 @@
       "scraped_at": "2026-10-15"
     },
     {
+      "id": "tt_7661028252932148513",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@jackroberts____/video/7661028252932148513",
+      "caption": "Your AI thinking time now pays you.\nYou don't change a single habit.\nInstall this free VS Code extension.\nIt's called Kickbacks.\nClaude Code still makes you wait.\nThat wait now shows an ad.\nYou get paid when it shows.\nSame wait.\nNew paycheck.\nLike getting paid to sit in traffic.\nThe wait was happening anyway.\nThat dead time was never really free.\nKickbacks just started billing for it.\nInstall it before your next long run.\n#kickbacks #vscode #claudecode #getpaid #sidehustle",
+      "hook": "Your AI thinking time now pays you",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "jackroberts____",
+      "views": 584500,
+      "likes": 35500,
+      "comments": 174,
+      "shares": 3352,
+      "thumbnail": "",
+      "hashtags": [
+        "kickbacks",
+        "vscode",
+        "claudecode",
+        "getpaid",
+        "sidehustle",
+        "appextension"
+      ],
+      "created_at": "2026-07-10",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7677578098614816021",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@eguonormajemite/video/7677578098614816021",
@@ -3021,6 +3288,31 @@
       "scraped_at": "2026-07-07"
     },
     {
+      "id": "tt_7678329956136520973",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@mattrwolfe/video/7678329956136520973",
+      "caption": "You don’t need a massive GPU server to run powerful AI models locally anymore.\n \nModels like Qwen 3.8 27B can run on consumer-grade computers, and LM Studio makes the whole process ridiculously easy.\n \nYou just search for the model → choose the highest-quality quantization your computer can handle → download it → start chatting.\n \nLM Studio will even tell you whether a specific version should run on your machine before you download it.\n \nLocal models keep getting smaller, more efficient, and more capable. Combined with the extra layer of privacy and data security, it's natural that people are ",
+      "hook": "You don’t need a massive GPU server to run powerful AI models locally anymore",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "mattrwolfe",
+      "views": 492300,
+      "likes": 26000,
+      "comments": 519,
+      "shares": 2397,
+      "thumbnail": "",
+      "hashtags": [
+        "ai",
+        "ainews",
+        "aiagents",
+        "aitips",
+        "chatgpt",
+        "softwarereview"
+      ],
+      "created_at": "2026-08-26",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7442760215839165728",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@jordanjcreates/video/7442760215839165728",
@@ -3173,6 +3465,31 @@
       ],
       "created_at": "2026-02-16",
       "scraped_at": "2026-07-29"
+    },
+    {
+      "id": "tt_7582335328350965013",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@bursinru/video/7582335328350965013",
+      "caption": "App name - MyHours: daily routine planner #habit #routine #app #tracker #appstore ",
+      "hook": "App name - MyHours: daily routine planner #habit #routine #app #tracker #appstore",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "bursinru",
+      "views": 466100,
+      "likes": 4625,
+      "comments": 108,
+      "shares": 389,
+      "thumbnail": "",
+      "hashtags": [
+        "habit",
+        "routine",
+        "app",
+        "tracker",
+        "appstore",
+        "appoftheday"
+      ],
+      "created_at": "2025-12-10",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7637817592496803094",
@@ -3619,31 +3936,6 @@
       "scraped_at": "2026-07-30"
     },
     {
-      "id": "tt_7582335328350965013",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@bursinru/video/7582335328350965013",
-      "caption": "App name - MyHours: daily routine planner #habit #routine #app #tracker #appstore ",
-      "hook": "App name - MyHours: daily routine planner #habit #routine #app #tracker #appstore",
-      "hook_label": "OTHER",
-      "has_product": true,
-      "author": "bursinru",
-      "views": 409800,
-      "likes": 4046,
-      "comments": 86,
-      "shares": 331,
-      "thumbnail": "",
-      "hashtags": [
-        "habit",
-        "routine",
-        "app",
-        "tracker",
-        "appstore",
-        "appoftheday"
-      ],
-      "created_at": "2025-12-10",
-      "scraped_at": "2026-10-15"
-    },
-    {
       "id": "tt_7581272261030612232",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@harley.digital/video/7581272261030612232",
@@ -3666,31 +3958,6 @@
       ],
       "created_at": "2025-12-08",
       "scraped_at": "2026-08-15"
-    },
-    {
-      "id": "tt_7661028252932148513",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@jackroberts____/video/7661028252932148513",
-      "caption": "Your AI thinking time now pays you.\nYou don't change a single habit.\nInstall this free VS Code extension.\nIt's called Kickbacks.\nClaude Code still makes you wait.\nThat wait now shows an ad.\nYou get paid when it shows.\nSame wait.\nNew paycheck.\nLike getting paid to sit in traffic.\nThe wait was happening anyway.\nThat dead time was never really free.\nKickbacks just started billing for it.\nInstall it before your next long run.\n#kickbacks #vscode #claudecode #getpaid #sidehustle",
-      "hook": "Your AI thinking time now pays you",
-      "hook_label": "OTHER",
-      "has_product": true,
-      "author": "jackroberts____",
-      "views": 402500,
-      "likes": 23600,
-      "comments": 148,
-      "shares": 2388,
-      "thumbnail": "",
-      "hashtags": [
-        "kickbacks",
-        "vscode",
-        "claudecode",
-        "getpaid",
-        "sidehustle",
-        "appextension"
-      ],
-      "created_at": "2026-07-10",
-      "scraped_at": "2026-07-29"
     },
     {
       "id": "tt_7535106025452621078",
@@ -3924,6 +4191,31 @@
       ],
       "created_at": "2026-01-15",
       "scraped_at": "2026-07-23"
+    },
+    {
+      "id": "tt_7591227756613045526",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@lil.traveltip/video/7591227756613045526",
+      "caption": "After 15 years of planning trips by hand, this honestly feels unreal😭🥹\nYou pick where you’re going, add your dates, and the app creates your entire itinerary in seconds.\nNo more doing travel plans manually,whether you’re traveling solo or with friends.\nFrom a trip to Spain to Italy, Rome, Europe, New York, London, Paris, Bali, Dubai, Japan, Barcelona, this app helps you plan your itinerary, daily schedule, travel routes, travel recommendations, and saved travel posts all in one place.\nPerfect for trip planning 2026 and beyond. Simple, fast, and stress free🤤\ntravel app, trip planner, itinera",
+      "hook": "After 15 years of planning trips by hand, this honestly feels unreal😭🥹",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "lil.traveltip",
+      "views": 372900,
+      "likes": 12200,
+      "comments": 60,
+      "shares": 2539,
+      "thumbnail": "",
+      "hashtags": [
+        "roamy",
+        "traveltips",
+        "travelplanning",
+        "travelapp",
+        "itinerary",
+        "appoftheday"
+      ],
+      "created_at": "2026-01-03",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7623525294846135574",
@@ -4181,6 +4473,36 @@
       "scraped_at": "2026-07-20"
     },
     {
+      "id": "tt_7634994246881135893",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@leon.petrou/video/7634994246881135893",
+      "caption": "Claude can now control your browser and do your repetitive work for you 🤯\nBut the Chrome extension is rated 2.7 stars… because 99% of people are using it wrong.\nHere's the trick the pros use: record the task ONCE with Tango, paste the guide into Claude, and watch it run your workflow on autopilot (HubSpot, Asana, anything).\nComment \"tutorial\" and I'll send you the full setup 👇\n#Claude #AI #AIAgents #Productivity #ChatGPT #Automation #Tango #WorkSmarter #AItools #ChromeExtension",
+      "hook": "Claude can now control your browser and do your repetitive work for you 🤯",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "leon.petrou",
+      "views": 331200,
+      "likes": 11100,
+      "comments": 962,
+      "shares": 2250,
+      "thumbnail": "",
+      "hashtags": [
+        "claude",
+        "ai",
+        "aiagents",
+        "productivity",
+        "chatgpt",
+        "automation",
+        "tango",
+        "worksmarter",
+        "aitools",
+        "chromeextension",
+        "chromextension"
+      ],
+      "created_at": "2026-05-01",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7286506945765199110",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@diamondsystem.oficial/video/7286506945765199110",
@@ -4333,36 +4655,6 @@
       ],
       "created_at": "2026-04-02",
       "scraped_at": "2026-06-09"
-    },
-    {
-      "id": "tt_7634994246881135893",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@leon.petrou/video/7634994246881135893",
-      "caption": "Claude can now control your browser and do your repetitive work for you 🤯\nBut the Chrome extension is rated 2.7 stars… because 99% of people are using it wrong.\nHere's the trick the pros use: record the task ONCE with Tango, paste the guide into Claude, and watch it run your workflow on autopilot (HubSpot, Asana, anything).\nComment \"tutorial\" and I'll send you the full setup 👇\n#Claude #AI #AIAgents #Productivity #ChatGPT #Automation #Tango #WorkSmarter #AItools #ChromeExtension",
-      "hook": "Claude can now control your browser and do your repetitive work for you 🤯",
-      "hook_label": "OTHER",
-      "has_product": true,
-      "author": "leon.petrou",
-      "views": 310000,
-      "likes": 10300,
-      "comments": 949,
-      "shares": 2120,
-      "thumbnail": "",
-      "hashtags": [
-        "claude",
-        "ai",
-        "aiagents",
-        "productivity",
-        "chatgpt",
-        "automation",
-        "tango",
-        "worksmarter",
-        "aitools",
-        "chromeextension",
-        "chromextension"
-      ],
-      "created_at": "2026-05-01",
-      "scraped_at": "2026-10-15"
     },
     {
       "id": "tt_7471155025885072656",
@@ -4861,6 +5153,29 @@
       "scraped_at": "2026-11-15"
     },
     {
+      "id": "tt_7423414062387711274",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@setups_ai/video/7423414062387711274",
+      "caption": "Powerful chrome extensions you should know (part 1) answer any question on a webpage #automate #productivity #aitools ",
+      "hook": "Powerful chrome extensions you should know (part 1) answer any question on a webpage #automate #productivity #aitools",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "setups_ai",
+      "views": 275200,
+      "likes": 11800,
+      "comments": 35,
+      "shares": 1213,
+      "thumbnail": "",
+      "hashtags": [
+        "automate",
+        "productivity",
+        "aitools",
+        "chromextension"
+      ],
+      "created_at": "2024-10-08",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7613953584090057997",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@rising.bean/video/7613953584090057997",
@@ -4881,29 +5196,6 @@
       ],
       "created_at": "2026-03-06",
       "scraped_at": "2026-06-29"
-    },
-    {
-      "id": "tt_7423414062387711274",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@setups_ai/video/7423414062387711274",
-      "caption": "Powerful chrome extensions you should know (part 1) answer any question on a webpage #automate #productivity #aitools ",
-      "hook": "Powerful chrome extensions you should know (part 1) answer any question on a webpage #automate #productivity #aitools",
-      "hook_label": "OTHER",
-      "has_product": true,
-      "author": "setups_ai",
-      "views": 270700,
-      "likes": 11700,
-      "comments": 35,
-      "shares": 1198,
-      "thumbnail": "",
-      "hashtags": [
-        "automate",
-        "productivity",
-        "aitools",
-        "appextension"
-      ],
-      "created_at": "2024-10-08",
-      "scraped_at": "2026-11-15"
     },
     {
       "id": "tt_7248253456463449349",
@@ -5453,6 +5745,31 @@
       "scraped_at": "2026-07-07"
     },
     {
+      "id": "tt_7646769034867772690",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@guysitsjulia/video/7646769034867772690",
+      "caption": "It’s on App Store called 67: strict screen time blocker 🍵📚✨ OK NOW STOP SCROLLING #doomscrolling #67 #67app #productivity #motivation ",
+      "hook": "It’s on App Store called 67: strict screen time blocker 🍵📚✨ OK NOW STOP SCROLLING #doomscrolling #67 #67app #productivity #motivation",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "guysitsjulia",
+      "views": 237400,
+      "likes": 10100,
+      "comments": 240,
+      "shares": 560,
+      "thumbnail": "",
+      "hashtags": [
+        "doomscrolling",
+        "67",
+        "67app",
+        "productivity",
+        "motivation",
+        "appoftheday"
+      ],
+      "created_at": "2026-06-02",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7439361714459659575",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@paoloplaysgames/video/7439361714459659575",
@@ -5803,6 +6120,28 @@
       "scraped_at": "2026-07-21"
     },
     {
+      "id": "tt_7529567406709165334",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@ishowc0de/video/7529567406709165334",
+      "caption": "Mobile preview extension on vsCode #code #coding ",
+      "hook": "Mobile preview extension on vsCode #code #coding",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "ishowc0de",
+      "views": 216300,
+      "likes": 8580,
+      "comments": 80,
+      "shares": 696,
+      "thumbnail": "",
+      "hashtags": [
+        "code",
+        "coding",
+        "appextension"
+      ],
+      "created_at": "2025-07-21",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7653150655099489558",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@arkitechnology/video/7653150655099489558",
@@ -5851,28 +6190,6 @@
       ],
       "created_at": "2026-05-30",
       "scraped_at": "2026-06-20"
-    },
-    {
-      "id": "tt_7529567406709165334",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@ishowc0de/video/7529567406709165334",
-      "caption": "Mobile preview extension on vsCode #code #coding ",
-      "hook": "Mobile preview extension on vsCode #code #coding",
-      "hook_label": "OTHER",
-      "has_product": true,
-      "author": "ishowc0de",
-      "views": 213800,
-      "likes": 8514,
-      "comments": 81,
-      "shares": 692,
-      "thumbnail": "",
-      "hashtags": [
-        "code",
-        "coding",
-        "appextension"
-      ],
-      "created_at": "2025-07-21",
-      "scraped_at": "2026-11-15"
     },
     {
       "id": "tt_7335967903310810399",
@@ -6005,8 +6322,8 @@
       "author": "sourcetms",
       "views": 205000,
       "likes": 12900,
-      "comments": 495,
-      "shares": 1941,
+      "comments": 505,
+      "shares": 1942,
       "thumbnail": "",
       "hashtags": [
         "ai",
@@ -6020,7 +6337,7 @@
         "appextension"
       ],
       "created_at": "2024-12-29",
-      "scraped_at": "2026-11-15"
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7634017831478119693",
@@ -6173,6 +6490,26 @@
       ],
       "created_at": "2026-03-06",
       "scraped_at": "2026-09-15"
+    },
+    {
+      "id": "tt_7699012090794741006",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@savannahdaniele/video/7699012090794741006",
+      "caption": "this app is unfortunately not free but seriously it is so cute and makes my days more fun. this is for all of my girls who love to plan and love pinterest vibes",
+      "hook": "this app is unfortunately not free but seriously it is so cute and makes my days more fun",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "savannahdaniele",
+      "views": 195000,
+      "likes": 30000,
+      "comments": 85,
+      "shares": 486,
+      "thumbnail": "",
+      "hashtags": [
+        "appoftheday"
+      ],
+      "created_at": "2026-10-21",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7648675664308030733",
@@ -6816,6 +7153,31 @@
       ],
       "created_at": "2026-01-16",
       "scraped_at": "2026-07-28"
+    },
+    {
+      "id": "tt_7630211817532312862",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@maverickgpt/video/7630211817532312862",
+      "caption": "Here's how I make 100 UGC ads every hour using AI.\n\nJust paste in your product link and the AI pulls all the details automatically.\n\nThen:\n• Choose your video type (reaction, product in hand, or VO3)\n• Pick your platform, language, and duration\n• Choose from hundreds of avatars\n• Pick the voice and script (or upload your own)\n• Hit Generate\n\nThat's it. Go make as many as you want.\n\nThis is the biggest cheat code for making Meta ads that actually convert.\n\n#ai #aitools #ugc #createugc #metaads",
+      "hook": "Here's how I make 100 UGC ads every hour using AI",
+      "hook_label": "DEMO",
+      "has_product": false,
+      "author": "maverickgpt",
+      "views": 169900,
+      "likes": 7581,
+      "comments": 545,
+      "shares": 1198,
+      "thumbnail": "",
+      "hashtags": [
+        "ai",
+        "aitools",
+        "ugc",
+        "createugc",
+        "metaads",
+        "ugccreator"
+      ],
+      "created_at": "2026-04-18",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7653199363820342549",
@@ -7614,31 +7976,6 @@
       "scraped_at": "2026-07-29"
     },
     {
-      "id": "tt_7630211817532312862",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@maverickgpt/video/7630211817532312862",
-      "caption": "Here's how I make 100 UGC ads every hour using AI.\n\nJust paste in your product link and the AI pulls all the details automatically.\n\nThen:\n• Choose your video type (reaction, product in hand, or VO3)\n• Pick your platform, language, and duration\n• Choose from hundreds of avatars\n• Pick the voice and script (or upload your own)\n• Hit Generate\n\nThat's it. Go make as many as you want.\n\nThis is the biggest cheat code for making Meta ads that actually convert.\n\n#ai #aitools #ugc #createugc #metaads",
-      "hook": "Here's how I make 100 UGC ads every hour using AI",
-      "hook_label": "DEMO",
-      "has_product": false,
-      "author": "maverickgpt",
-      "views": 142300,
-      "likes": 6540,
-      "comments": 428,
-      "shares": 966,
-      "thumbnail": "",
-      "hashtags": [
-        "ai",
-        "aitools",
-        "ugc",
-        "createugc",
-        "metaads",
-        "ugccontentcreator"
-      ],
-      "created_at": "2026-04-18",
-      "scraped_at": "2026-10-15"
-    },
-    {
       "id": "tt_7563246648600661280",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@aliabdaal/video/7563246648600661280",
@@ -7681,6 +8018,34 @@
       ],
       "created_at": "2023-05-18",
       "scraped_at": "2026-07-17"
+    },
+    {
+      "id": "tt_7698415925753564424",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@zazencodes/video/7698415925753564424",
+      "caption": "Here's how to build a Claude Code software factory...\n\nHere I'm building a real feature on my production site. The factory includes subagents that review UX, UI, security and code quality. Here the factory escalated the result for me to review before merging.\n\nWatch more in my \"Build Your Own AI Software Factory with Claude Code\" video on YouTube\n\nThis video is sponsored by Anthropic.\nTry Claude Code: http://clau.de/ZazenCodes\n\n#Anthropic_Partner #ad #claudecode #subagents #codereview #aiagents #coding #softwareengineering",
+      "hook": "Here's how to build a Claude Code software factory",
+      "hook_label": "DEMO",
+      "has_product": true,
+      "author": "zazencodes",
+      "views": 139400,
+      "likes": 5333,
+      "comments": 106,
+      "shares": 1249,
+      "thumbnail": "",
+      "hashtags": [
+        "anthropic_partner",
+        "ad",
+        "claudecode",
+        "subagents",
+        "codereview",
+        "aiagents",
+        "coding",
+        "softwareengineering",
+        "softwarereview"
+      ],
+      "created_at": "2026-10-19",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7654303599140392213",
@@ -7975,6 +8340,31 @@
       ],
       "created_at": "2026-07-18",
       "scraped_at": "2026-08-15"
+    },
+    {
+      "id": "tt_7636461576236649741",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@cap_labs/video/7636461576236649741",
+      "caption": "Not wearing protection....while browsing can have some disastrous results on your PC. Heres 3 chrome extensions that you should use to browse the web safely.\n\n#chrome #browser #pc #pctips #techtips ",
+      "hook": "Not wearing protection",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "cap_labs",
+      "views": 135400,
+      "likes": 5384,
+      "comments": 123,
+      "shares": 395,
+      "thumbnail": "",
+      "hashtags": [
+        "chrome",
+        "browser",
+        "pc",
+        "pctips",
+        "techtips",
+        "chromextension"
+      ],
+      "created_at": "2026-05-05",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7654318156558781709",
@@ -8275,31 +8665,6 @@
       "scraped_at": "2026-07-09"
     },
     {
-      "id": "tt_7636461576236649741",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@cap_labs/video/7636461576236649741",
-      "caption": "Not wearing protection....while browsing can have some disastrous results on your PC. Heres 3 chrome extensions that you should use to browse the web safely.\n\n#chrome #browser #pc #pctips #techtips ",
-      "hook": "Not wearing protection",
-      "hook_label": "OTHER",
-      "has_product": true,
-      "author": "cap_labs",
-      "views": 126300,
-      "likes": 5101,
-      "comments": 119,
-      "shares": 368,
-      "thumbnail": "",
-      "hashtags": [
-        "chrome",
-        "browser",
-        "pc",
-        "pctips",
-        "techtips",
-        "chromextension"
-      ],
-      "created_at": "2026-05-05",
-      "scraped_at": "2026-11-15"
-    },
-    {
       "id": "tt_7609008163257421078",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@ardailyinfouk/video/7609008163257421078",
@@ -8582,6 +8947,26 @@
       ],
       "created_at": "2023-10-03",
       "scraped_at": "2026-07-12"
+    },
+    {
+      "id": "tt_7679349809194470676",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@gyamficodes_tech08/video/7679349809194470676",
+      "caption": "The Hidden VS Code Extension Gives You 30+ Developer Tools ",
+      "hook": "The Hidden VS Code Extension Gives You 30+ Developer Tools",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "gyamficodes_tech08",
+      "views": 115300,
+      "likes": 9004,
+      "comments": 64,
+      "shares": 667,
+      "thumbnail": "",
+      "hashtags": [
+        "appextension"
+      ],
+      "created_at": "2026-08-29",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7639606757135879437",
@@ -9301,6 +9686,31 @@
       "scraped_at": "2026-07-29"
     },
     {
+      "id": "tt_7704535273740307719",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@code_with_matt/video/7704535273740307719",
+      "caption": "A useful VS Code extension for frontend developers! 🚀\n\nPreview your website on different device sizes directly inside VS Code without constantly switching to your browser.\n\nExtension: Mobile Preview\n\n#VSCode \n#VSCodeExtensions #WebDevelopment #FrontendDeveloper #ResponsiveDesign ",
+      "hook": "A useful VS Code extension for frontend developers",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "code_with_matt",
+      "views": 96700,
+      "likes": 8984,
+      "comments": 42,
+      "shares": 761,
+      "thumbnail": "",
+      "hashtags": [
+        "vscode",
+        "vscodeextensions",
+        "webdevelopment",
+        "frontenddeveloper",
+        "responsivedesign",
+        "appextension"
+      ],
+      "created_at": "2026-11-05",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7638117923306917134",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@thecaelo/video/7638117923306917134",
@@ -10001,6 +10411,29 @@
       "scraped_at": "2026-06-20"
     },
     {
+      "id": "tt_7675094304775294238",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@vscode/video/7675094304775294238",
+      "caption": "💪🏽 Control your Android & iOS apps directly in VS Code with Mobile Canvas extension! #VSCode #ios #canvas",
+      "hook": "💪🏽 Control your Android & iOS apps directly in VS Code with Mobile Canvas extension",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "vscode",
+      "views": 81700,
+      "likes": 4835,
+      "comments": 105,
+      "shares": 403,
+      "thumbnail": "",
+      "hashtags": [
+        "vscode",
+        "ios",
+        "canvas",
+        "appextension"
+      ],
+      "created_at": "2026-08-17",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7343644664962075936",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@emdottech/video/7343644664962075936",
@@ -10137,27 +10570,26 @@
       "scraped_at": "2026-07-19"
     },
     {
-      "id": "tt_7675094304775294238",
+      "id": "tt_7648105181053209874",
       "platform": "tiktok",
-      "url": "https://www.tiktok.com/@vscode/video/7675094304775294238",
-      "caption": "💪🏽 Control your Android & iOS apps directly in VS Code with Mobile Canvas extension! #VSCode #ios #canvas",
-      "hook": "💪🏽 Control your Android & iOS apps directly in VS Code with Mobile Canvas extension",
+      "url": "https://www.tiktok.com/@tabikpun.dev/video/7648105181053209874",
+      "caption": "3 Extension ini akan membantu kalian dalam develop projek react #extension #vscode ",
+      "hook": "3 Extension ini akan membantu kalian dalam develop projek react #extension #vscode",
       "hook_label": "OTHER",
       "has_product": true,
-      "author": "vscode",
-      "views": 79300,
-      "likes": 4755,
-      "comments": 106,
-      "shares": 396,
+      "author": "tabikpun.dev",
+      "views": 79500,
+      "likes": 7086,
+      "comments": 33,
+      "shares": 378,
       "thumbnail": "",
       "hashtags": [
+        "extension",
         "vscode",
-        "ios",
-        "canvas",
         "appextension"
       ],
-      "created_at": "2026-08-17",
-      "scraped_at": "2026-10-15"
+      "created_at": "2026-06-06",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7591234222468205838",
@@ -10593,28 +11025,6 @@
       ],
       "created_at": "2026-01-27",
       "scraped_at": "2026-07-30"
-    },
-    {
-      "id": "tt_7648105181053209874",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@tabikpun.dev/video/7648105181053209874",
-      "caption": "3 Extension ini akan membantu kalian dalam develop projek react #extension #vscode ",
-      "hook": "3 Extension ini akan membantu kalian dalam develop projek react #extension #vscode",
-      "hook_label": "OTHER",
-      "has_product": true,
-      "author": "tabikpun.dev",
-      "views": 72000,
-      "likes": 6669,
-      "comments": 32,
-      "shares": 351,
-      "thumbnail": "",
-      "hashtags": [
-        "extension",
-        "vscode",
-        "appextension"
-      ],
-      "created_at": "2026-06-06",
-      "scraped_at": "2026-08-15"
     },
     {
       "id": "tt_7313500845138611461",
@@ -11899,6 +12309,30 @@
       "scraped_at": "2026-05-28"
     },
     {
+      "id": "tt_7603009275044056342",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@asherintech/video/7603009275044056342",
+      "caption": "Ultimate app for managing your life with AI 🧠\n\nI’ve been testing out Nori, an AI-powered family app that helps keep everything in one place. From shared calendars and meal planning to organising day-to-day life without the chaos.\n\nIt’s built for busy professionals and honestly makes staying on top of things so much easier, managing everything in one place.\n\nLink in bio 🔗\n\n@Nori \n•\n#NoriAI #NoriApp #AI #Productivity",
+      "hook": "Ultimate app for managing your life with AI 🧠",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "asherintech",
+      "views": 55100,
+      "likes": 833,
+      "comments": 39,
+      "shares": 398,
+      "thumbnail": "",
+      "hashtags": [
+        "noriai",
+        "noriapp",
+        "ai",
+        "productivity",
+        "appoftheday"
+      ],
+      "created_at": "2026-02-04",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7605818482571103519",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@chris.raroque/video/7605818482571103519",
@@ -12114,24 +12548,29 @@
       "scraped_at": "2026-11-15"
     },
     {
-      "id": "tt_7679349809194470676",
+      "id": "tt_7646912691663129869",
       "platform": "tiktok",
-      "url": "https://www.tiktok.com/@gyamficodes_tech08/video/7679349809194470676",
-      "caption": "The Hidden VS Code Extension Gives You 30+ Developer Tools ",
-      "hook": "The Hidden VS Code Extension Gives You 30+ Developer Tools",
+      "url": "https://www.tiktok.com/@sxnxp/video/7646912691663129869",
+      "caption": "I feel like I'm at my breaking point when it comes to how addicted I am to my phone, and I need to make a change. I found an app called Foqos (not sponsored AT ALL) that lets you create a \"brick\" device using things you already have FOR FREE! I wanted to share in case you are also struggling right now, because I cannot be spending $70 just to live my life. I'll check back in to see how it's going after I use it for a bit. If you have any other tips, I would LOVE to hear them.\n\n#phoneaddiction #screentime #screentimehack #socialmediaaddiction #freeapps",
+      "hook": "I feel like I'm at my breaking point when it comes to how addicted I am to my phone, and I need to make a change",
       "hook_label": "OTHER",
       "has_product": true,
-      "author": "gyamficodes_tech08",
-      "views": 52500,
-      "likes": 4383,
-      "comments": 49,
-      "shares": 369,
+      "author": "sxnxp",
+      "views": 52600,
+      "likes": 2222,
+      "comments": 40,
+      "shares": 112,
       "thumbnail": "",
       "hashtags": [
-        "appextension"
+        "phoneaddiction",
+        "screentime",
+        "screentimehack",
+        "socialmediaaddiction",
+        "freeapps",
+        "appoftheday"
       ],
-      "created_at": "2026-08-29",
-      "scraped_at": "2026-09-15"
+      "created_at": "2026-06-02",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7606766808049224974",
@@ -12315,6 +12754,31 @@
       ],
       "created_at": "2025-12-20",
       "scraped_at": "2026-07-06"
+    },
+    {
+      "id": "tt_7691803128382885152",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@felixcallahan.ai/video/7691803128382885152",
+      "caption": "design.md inspector Chrome extension reveals any website’s exact colors, fonts, and layout with one click. Perfect for UX designers and product builders looking for fast, smart inspiration. #AI #UXDesign #TechTools #WebDesign #Productivity ",
+      "hook": "design",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "felixcallahan.ai",
+      "views": 49900,
+      "likes": 2079,
+      "comments": 19,
+      "shares": 1098,
+      "thumbnail": "",
+      "hashtags": [
+        "ai",
+        "uxdesign",
+        "techtools",
+        "webdesign",
+        "productivity",
+        "chromextension"
+      ],
+      "created_at": "2026-10-01",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7631130962872585504",
@@ -12639,6 +13103,31 @@
       "scraped_at": "2026-08-15"
     },
     {
+      "id": "tt_7685189610216951054",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@buggyjaz/video/7685189610216951054",
+      "caption": "Here’s a tut! #chromeextensions #chrome#macbook#pink#fyppppppppppppppppppppppp ",
+      "hook": "Here’s a tut",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "buggyjaz",
+      "views": 47600,
+      "likes": 2340,
+      "comments": 27,
+      "shares": 117,
+      "thumbnail": "",
+      "hashtags": [
+        "chromeextensions",
+        "chrome",
+        "macbook",
+        "pink",
+        "fyppppppppppppppppppppppp",
+        "chromextension"
+      ],
+      "created_at": "2026-09-14",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7616715094805761302",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@nathanhodgson.ai/video/7616715094805761302",
@@ -12894,6 +13383,31 @@
       "scraped_at": "2026-07-12"
     },
     {
+      "id": "tt_7623575527466487071",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@thecampusai/video/7623575527466487071",
+      "caption": "It cross checks against 5 of the largest homework datasets in the world… available on the Chrome/edge Web Stores #collegelife #homework #chromeextension #midterm #ai ",
+      "hook": "It cross checks against 5 of the largest homework datasets in the world… available on the Chrome/edge Web Stores #collegelife #homework #chromeextension #midterm #ai",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "thecampusai",
+      "views": 44300,
+      "likes": 490,
+      "comments": 11,
+      "shares": 82,
+      "thumbnail": "",
+      "hashtags": [
+        "collegelife",
+        "homework",
+        "chromeextension",
+        "midterm",
+        "ai",
+        "chromextension"
+      ],
+      "created_at": "2026-04-01",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7591893149178400030",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@goviral.app/video/7591893149178400030",
@@ -12967,6 +13481,31 @@
       "scraped_at": "2026-06-09"
     },
     {
+      "id": "tt_7714303187091557633",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@tilt.app1/video/7714303187091557633",
+      "caption": "I built an app for people who have way too much on their minds.\n\nJust speak. Tilt takes care of your reminders. 💡\n\nSearch “Tilt Voice Reminders” on the App Store.\n\n#productivity #lifehack #dailyplanner #aiapps #iphoneapps ",
+      "hook": "I built an app for people who have way too much on their minds",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "tilt.app1",
+      "views": 43500,
+      "likes": 30,
+      "comments": 6,
+      "shares": 1,
+      "thumbnail": "",
+      "hashtags": [
+        "productivity",
+        "lifehack",
+        "dailyplanner",
+        "aiapps",
+        "iphoneapps",
+        "appoftheday"
+      ],
+      "created_at": "2026-12-01",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7637556200997031190",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@iextensions/video/7637556200997031190",
@@ -12988,6 +13527,28 @@
       ],
       "created_at": "2026-05-08",
       "scraped_at": "2026-07-21"
+    },
+    {
+      "id": "tt_7690343492328934677",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@coach.k.s/video/7690343492328934677",
+      "caption": "Link is in my Bio to get the extension #fypシ゚viral #youtubeautomation ",
+      "hook": "Link is in my Bio to get the extension #fypシ゚viral #youtubeautomation",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "coach.k.s",
+      "views": 43000,
+      "likes": 2921,
+      "comments": 155,
+      "shares": 235,
+      "thumbnail": "",
+      "hashtags": [
+        "fypシ゚viral",
+        "youtubeautomation",
+        "appextension"
+      ],
+      "created_at": "2026-09-27",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7632381316415147285",
@@ -13035,6 +13596,31 @@
       "scraped_at": "2026-07-30"
     },
     {
+      "id": "tt_7681008990817471757",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@alwaysasiamarie/video/7681008990817471757",
+      "caption": "My favorite apps for making wellness a little easier 🤍📱\n\nMy iPad has been my little wellness + productivity space for years now, and keeping it separate from the constant notifications on my phone has made such a difference for me.\n\nThe apps:\n☁️ DailyBean — free + optional premium\n💍 Ultrahuman — free, no subscription\n📖 5 Minute Journal — paid\n🧠 Rosebud — free + optional premium\n🍽️ MyFitnessPal — free + optional premium\n🌱 Habit — free + optional premium\n\nsave this for your next wellness app refresh ✨\n•\n•\n•\n•\n#wellnessroutine #digitalwellness #wellnesstips #ipad #wellnesstok",
+      "hook": "My favorite apps for making wellness a little easier 🤍📱",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "alwaysasiamarie",
+      "views": 41800,
+      "likes": 2478,
+      "comments": 52,
+      "shares": 203,
+      "thumbnail": "",
+      "hashtags": [
+        "wellnessroutine",
+        "digitalwellness",
+        "wellnesstips",
+        "ipad",
+        "wellnesstok",
+        "appoftheday"
+      ],
+      "created_at": "2026-09-02",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7648699752531512590",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@zackshutt/video/7648699752531512590",
@@ -13058,6 +13644,38 @@
       ],
       "created_at": "2026-06-07",
       "scraped_at": "2026-06-08"
+    },
+    {
+      "id": "tt_7713200121512643860",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@wizardftb1/video/7713200121512643860",
+      "caption": "WorkFlowEnhancer New Version 👾🔥 || Join The Telegram For Updates || Tags - #WorkFlowEnhancer #aftereffects #extension #plugins #ui #4k #60 #fps #60fps #wizardftbl\n\nupload method > @wizardftb1 #wizardftbluploadmethod X @editing.news #editingnews",
+      "hook": "WorkFlowEnhancer New Version 👾🔥 || Join The Telegram For Updates || Tags - #WorkFlowEnhancer #aftereffects #extension #plugins #ui #4k #60 #fps #60fps #wizardftbl",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "wizardftb1",
+      "views": 40700,
+      "likes": 5450,
+      "comments": 154,
+      "shares": 508,
+      "thumbnail": "",
+      "hashtags": [
+        "workflowenhancer",
+        "aftereffects",
+        "extension",
+        "plugins",
+        "ui",
+        "4k",
+        "60",
+        "fps",
+        "60fps",
+        "wizardftbl",
+        "wizardftbluploadmethod",
+        "editingnews",
+        "appextension"
+      ],
+      "created_at": "2026-11-28",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7213030286190365998",
@@ -13290,6 +13908,29 @@
       ],
       "created_at": "2024-01-22",
       "scraped_at": "2026-07-30"
+    },
+    {
+      "id": "tt_7545141163389455629",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@_mrslulu/video/7545141163389455629",
+      "caption": "✨ Run IPad Girlies the “Orion” Browser lets you use extensions for Canvas ✨ BetterCanvas extension Orion app #ipad #college #fyp ",
+      "hook": "✨ Run IPad Girlies the “Orion” Browser lets you use extensions for Canvas ✨ BetterCanvas extension Orion app #ipad #college #fyp",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "_mrslulu",
+      "views": 39200,
+      "likes": 303,
+      "comments": 10,
+      "shares": 23,
+      "thumbnail": "",
+      "hashtags": [
+        "ipad",
+        "college",
+        "fyp",
+        "appextension"
+      ],
+      "created_at": "2025-09-01",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7597184957408136462",
@@ -13525,29 +14166,6 @@
       "scraped_at": "2026-05-26"
     },
     {
-      "id": "tt_7545141163389455629",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@_mrslulu/video/7545141163389455629",
-      "caption": "✨ Run IPad Girlies the “Orion” Browser lets you use extensions for Canvas ✨ BetterCanvas extension Orion app #ipad #college #fyp ",
-      "hook": "✨ Run IPad Girlies the “Orion” Browser lets you use extensions for Canvas ✨ BetterCanvas extension Orion app #ipad #college #fyp",
-      "hook_label": "OTHER",
-      "has_product": true,
-      "author": "_mrslulu",
-      "views": 38000,
-      "likes": 296,
-      "comments": 9,
-      "shares": 23,
-      "thumbnail": "",
-      "hashtags": [
-        "ipad",
-        "college",
-        "fyp",
-        "appextension"
-      ],
-      "created_at": "2025-09-01",
-      "scraped_at": "2026-11-15"
-    },
-    {
       "id": "tt_7651364124844182797",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@ascendedapp/video/7651364124844182797",
@@ -13669,28 +14287,6 @@
       ],
       "created_at": "2026-06-24",
       "scraped_at": "2026-07-07"
-    },
-    {
-      "id": "tt_7690343492328934677",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@coach.k.s/video/7690343492328934677",
-      "caption": "Link is in my Bio to get the extension #fypシ゚viral #youtubeautomation ",
-      "hook": "Link is in my Bio to get the extension #fypシ゚viral #youtubeautomation",
-      "hook_label": "OTHER",
-      "has_product": true,
-      "author": "coach.k.s",
-      "views": 37200,
-      "likes": 2605,
-      "comments": 144,
-      "shares": 214,
-      "thumbnail": "",
-      "hashtags": [
-        "fypシ゚viral",
-        "youtubeautomation",
-        "appextension"
-      ],
-      "created_at": "2026-09-27",
-      "scraped_at": "2026-11-15"
     },
     {
       "id": "tt_7228012535608298753",
@@ -13913,6 +14509,29 @@
       ],
       "created_at": "2023-03-10",
       "scraped_at": "2026-07-28"
+    },
+    {
+      "id": "tt_7702527178168093982",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@beardedteacher/video/7702527178168093982",
+      "caption": "Use this Safari extension to extend the web browser on iPhone Duo’s front screen! #iphonetips #techtips #iphoneduo ",
+      "hook": "Use this Safari extension to extend the web browser on iPhone Duo’s front screen",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "beardedteacher",
+      "views": 35200,
+      "likes": 809,
+      "comments": 63,
+      "shares": 81,
+      "thumbnail": "",
+      "hashtags": [
+        "iphonetips",
+        "techtips",
+        "iphoneduo",
+        "appextension"
+      ],
+      "created_at": "2026-10-30",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_6931397739930520838",
@@ -14686,29 +15305,6 @@
       "scraped_at": "2026-07-20"
     },
     {
-      "id": "tt_7702527178168093982",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@beardedteacher/video/7702527178168093982",
-      "caption": "Use this Safari extension to extend the web browser on iPhone Duo’s front screen! #iphonetips #techtips #iphoneduo ",
-      "hook": "Use this Safari extension to extend the web browser on iPhone Duo’s front screen",
-      "hook_label": "OTHER",
-      "has_product": true,
-      "author": "beardedteacher",
-      "views": 29000,
-      "likes": 740,
-      "comments": 58,
-      "shares": 74,
-      "thumbnail": "",
-      "hashtags": [
-        "iphonetips",
-        "techtips",
-        "iphoneduo",
-        "appextension"
-      ],
-      "created_at": "2026-10-30",
-      "scraped_at": "2026-11-15"
-    },
-    {
       "id": "tt_7655038875206814977",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@charliesebastianai/video/7655038875206814977",
@@ -14851,6 +15447,26 @@
       ],
       "created_at": "2026-05-22",
       "scraped_at": "2026-07-17"
+    },
+    {
+      "id": "tt_7624566510526221582",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@ishfrfr/video/7624566510526221582",
+      "caption": "How to get geode mod extension ",
+      "hook": "How to get geode mod extension",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "ishfrfr",
+      "views": 27400,
+      "likes": 334,
+      "comments": 38,
+      "shares": 15,
+      "thumbnail": "",
+      "hashtags": [
+        "appextension"
+      ],
+      "created_at": "2026-04-03",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7641412971574365453",
@@ -15277,31 +15893,6 @@
       ],
       "created_at": "2026-05-20",
       "scraped_at": "2026-06-30"
-    },
-    {
-      "id": "tt_7623575527466487071",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@thecampusai/video/7623575527466487071",
-      "caption": "It cross checks against 5 of the largest homework datasets in the world… available on the Chrome/edge Web Stores #collegelife #homework #chromeextension #midterm #ai ",
-      "hook": "It cross checks against 5 of the largest homework datasets in the world… available on the Chrome/edge Web Stores #collegelife #homework #chromeextension #midterm #ai",
-      "hook_label": "OTHER",
-      "has_product": true,
-      "author": "thecampusai",
-      "views": 25500,
-      "likes": 262,
-      "comments": 9,
-      "shares": 40,
-      "thumbnail": "",
-      "hashtags": [
-        "collegelife",
-        "homework",
-        "chromeextension",
-        "midterm",
-        "ai",
-        "chromextension"
-      ],
-      "created_at": "2026-04-01",
-      "scraped_at": "2026-10-15"
     },
     {
       "id": "tt_7635034687819287839",
@@ -15937,26 +16528,6 @@
       "scraped_at": "2026-07-18"
     },
     {
-      "id": "tt_7624566510526221582",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@ishfrfr/video/7624566510526221582",
-      "caption": "How to get geode mod extension ",
-      "hook": "How to get geode mod extension",
-      "hook_label": "OTHER",
-      "has_product": true,
-      "author": "ishfrfr",
-      "views": 22300,
-      "likes": 265,
-      "comments": 50,
-      "shares": 13,
-      "thumbnail": "",
-      "hashtags": [
-        "appextension"
-      ],
-      "created_at": "2026-04-03",
-      "scraped_at": "2026-07-29"
-    },
-    {
       "id": "tt_7008329625419926790",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@liannefrankel/video/7008329625419926790",
@@ -16289,6 +16860,31 @@
       ],
       "created_at": "2026-05-19",
       "scraped_at": "2026-08-15"
+    },
+    {
+      "id": "tt_7623424097397017863",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@hiyajiji/video/7623424097397017863",
+      "caption": "5 chrome extensions that make wfh easier\n\nthese are the ones i use almost every day to make my workflow smoother and less stressful:\n⭐️ gofullpage — full page screenshots in one click\n⭐️ lightshot — quick snips and easy annotations\n⭐️ awesome screen recorder — record tutorials or client walkthroughs\n⭐️ convert picture to text — copy text from images instantly\n⭐️ color picker — grab exact colors from any website\n\nwhich one are you already using, or do you have something to recommend? 🤍\n\n#workfromhome #chromeextensions #productivitytools #desksetup #wfhsetup\n\n🏷️ chrome extensions for productiv",
+      "hook": "5 chrome extensions that make wfh easier",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "hiyajiji",
+      "views": 20900,
+      "likes": 575,
+      "comments": 17,
+      "shares": 39,
+      "thumbnail": "",
+      "hashtags": [
+        "workfromhome",
+        "chromeextensions",
+        "productivitytools",
+        "desksetup",
+        "wfhsetup",
+        "chromextension"
+      ],
+      "created_at": "2026-03-31",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7633494133545504022",
@@ -16656,31 +17252,6 @@
       ],
       "created_at": "2026-05-03",
       "scraped_at": "2026-07-29"
-    },
-    {
-      "id": "tt_7623424097397017863",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@hiyajiji/video/7623424097397017863",
-      "caption": "5 chrome extensions that make wfh easier\n\nthese are the ones i use almost every day to make my workflow smoother and less stressful:\n⭐️ gofullpage — full page screenshots in one click\n⭐️ lightshot — quick snips and easy annotations\n⭐️ awesome screen recorder — record tutorials or client walkthroughs\n⭐️ convert picture to text — copy text from images instantly\n⭐️ color picker — grab exact colors from any website\n\nwhich one are you already using, or do you have something to recommend? 🤍\n\n#workfromhome #chromeextensions #productivitytools #desksetup #wfhsetup\n\n🏷️ chrome extensions for productiv",
-      "hook": "5 chrome extensions that make wfh easier",
-      "hook_label": "OTHER",
-      "has_product": true,
-      "author": "hiyajiji",
-      "views": 19600,
-      "likes": 542,
-      "comments": 16,
-      "shares": 34,
-      "thumbnail": "",
-      "hashtags": [
-        "workfromhome",
-        "chromeextensions",
-        "productivitytools",
-        "desksetup",
-        "wfhsetup",
-        "chromextension"
-      ],
-      "created_at": "2026-03-31",
-      "scraped_at": "2026-11-15"
     },
     {
       "id": "tt_7217234350948044074",
@@ -17745,6 +18316,31 @@
       "scraped_at": "2026-05-29"
     },
     {
+      "id": "tt_7713495008464129294",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@koza.vfx/video/7713495008464129294",
+      "caption": "Extension out now, Link in bio! │ Edit // After effects extension/panel // #viral #edit #aftereffects #aftereffectsextension #fyp",
+      "hook": "Extension out now, Link in bio",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "koza.vfx",
+      "views": 15400,
+      "likes": 1449,
+      "comments": 110,
+      "shares": 199,
+      "thumbnail": "",
+      "hashtags": [
+        "viral",
+        "edit",
+        "aftereffects",
+        "aftereffectsextension",
+        "fyp",
+        "appextension"
+      ],
+      "created_at": "2026-11-29",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7587233224947027221",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@angusscutt.ai/video/7587233224947027221",
@@ -17768,6 +18364,30 @@
       ],
       "created_at": "2025-12-24",
       "scraped_at": "2026-07-10"
+    },
+    {
+      "id": "tt_7695473855799872782",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@brandonisrando/video/7695473855799872782",
+      "caption": "Day 1 of making of making chrome extension: no signal #backrooms #nosignal #chromeextension #coding",
+      "hook": "Day 1 of making of making chrome extension: no signal #backrooms #nosignal #chromeextension #coding",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "brandonisrando",
+      "views": 15300,
+      "likes": 575,
+      "comments": 23,
+      "shares": 32,
+      "thumbnail": "",
+      "hashtags": [
+        "backrooms",
+        "nosignal",
+        "chromeextension",
+        "coding",
+        "chromextension"
+      ],
+      "created_at": "2026-10-11",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7639785429310410006",
@@ -18992,6 +19612,31 @@
       "scraped_at": "2026-07-30"
     },
     {
+      "id": "tt_7624676287205936402",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@czayanide/video/7624676287205936402",
+      "caption": "RENDERING SOFTWARE REVIEW #architecture #arki #software #arkiph #tiktokph ",
+      "hook": "RENDERING SOFTWARE REVIEW #architecture #arki #software #arkiph #tiktokph",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "czayanide",
+      "views": 11200,
+      "likes": 476,
+      "comments": 21,
+      "shares": 30,
+      "thumbnail": "",
+      "hashtags": [
+        "architecture",
+        "arki",
+        "software",
+        "arkiph",
+        "tiktokph",
+        "softwarereview"
+      ],
+      "created_at": "2026-04-03",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7665811479144238366",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@saladpictures_/video/7665811479144238366",
@@ -19040,31 +19685,6 @@
       ],
       "created_at": "2025-08-29",
       "scraped_at": "2026-10-15"
-    },
-    {
-      "id": "tt_7624676287205936402",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@czayanide/video/7624676287205936402",
-      "caption": "RENDERING SOFTWARE REVIEW #architecture #arki #software #arkiph #tiktokph ",
-      "hook": "RENDERING SOFTWARE REVIEW #architecture #arki #software #arkiph #tiktokph",
-      "hook_label": "OTHER",
-      "has_product": true,
-      "author": "czayanide",
-      "views": 11100,
-      "likes": 474,
-      "comments": 21,
-      "shares": 30,
-      "thumbnail": "",
-      "hashtags": [
-        "architecture",
-        "arki",
-        "software",
-        "arkiph",
-        "tiktokph",
-        "softwarereview"
-      ],
-      "created_at": "2026-04-03",
-      "scraped_at": "2026-11-15"
     },
     {
       "id": "tt_7628022527880662292",
@@ -20707,30 +21327,6 @@
       "scraped_at": "2026-07-23"
     },
     {
-      "id": "tt_7603009275044056342",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@asherintech/video/7603009275044056342",
-      "caption": "Ultimate app for managing your life with AI 🧠\n\nI’ve been testing out Nori, an AI-powered family app that helps keep everything in one place. From shared calendars and meal planning to organising day-to-day life without the chaos.\n\nIt’s built for busy professionals and honestly makes staying on top of things so much easier, managing everything in one place.\n\nLink in bio 🔗\n\n@Nori \n•\n#NoriAI #NoriApp #AI #Productivity",
-      "hook": "Ultimate app for managing your life with AI 🧠",
-      "hook_label": "OTHER",
-      "has_product": true,
-      "author": "asherintech",
-      "views": 8223,
-      "likes": 200,
-      "comments": 13,
-      "shares": 26,
-      "thumbnail": "",
-      "hashtags": [
-        "noriai",
-        "noriapp",
-        "ai",
-        "productivity",
-        "appoftheday"
-      ],
-      "created_at": "2026-02-04",
-      "scraped_at": "2026-06-10"
-    },
-    {
       "id": "tt_7646585505374653709",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@emilyeveryday_/video/7646585505374653709",
@@ -21230,30 +21826,6 @@
       "scraped_at": "2026-06-22"
     },
     {
-      "id": "tt_7695473855799872782",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@brandonisrando/video/7695473855799872782",
-      "caption": "Day 1 of making of making chrome extension: no signal #backrooms #nosignal #chromeextension #coding",
-      "hook": "Day 1 of making of making chrome extension: no signal #backrooms #nosignal #chromeextension #coding",
-      "hook_label": "OTHER",
-      "has_product": true,
-      "author": "brandonisrando",
-      "views": 7526,
-      "likes": 307,
-      "comments": 13,
-      "shares": 19,
-      "thumbnail": "",
-      "hashtags": [
-        "backrooms",
-        "nosignal",
-        "chromeextension",
-        "coding",
-        "chromextension"
-      ],
-      "created_at": "2026-10-11",
-      "scraped_at": "2026-10-15"
-    },
-    {
       "id": "tt_7093269980489207082",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@kortistortoise/video/7093269980489207082",
@@ -21481,6 +22053,31 @@
       "scraped_at": "2026-06-30"
     },
     {
+      "id": "tt_7417892760025419038",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@getquibble.com/video/7417892760025419038",
+      "caption": "The best ai app for college assignments #ai #app #college #homework #lifehacks ",
+      "hook": "The best ai app for college assignments #ai #app #college #homework #lifehacks",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "getquibble.com",
+      "views": 7091,
+      "likes": 42,
+      "comments": 1,
+      "shares": 1,
+      "thumbnail": "",
+      "hashtags": [
+        "ai",
+        "app",
+        "college",
+        "homework",
+        "lifehacks",
+        "appextension"
+      ],
+      "created_at": "2024-09-23",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7664244463060978966",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@infohubofficialy/video/7664244463060978966",
@@ -21601,6 +22198,29 @@
       ],
       "created_at": "2026-05-28",
       "scraped_at": "2026-11-15"
+    },
+    {
+      "id": "tt_7697881055595924788",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@hacheoliva7/video/7697881055595924788",
+      "caption": "Para poder controlar Appsheet con Claude necesitas la extensión en la web, Ya con la instalación puedes darle instrucciones de que app necesitas #appsheet #exceltips #dashboard ",
+      "hook": "Para poder controlar Appsheet con Claude necesitas la extensión en la web, Ya con la instalación puedes darle instrucciones de que app necesitas #appsheet #exceltips #dashboard",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "hacheoliva7",
+      "views": 6962,
+      "likes": 188,
+      "comments": 5,
+      "shares": 5,
+      "thumbnail": "",
+      "hashtags": [
+        "appsheet",
+        "exceltips",
+        "dashboard",
+        "appextension"
+      ],
+      "created_at": "2026-10-18",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7633605760349474061",
@@ -22389,6 +23009,32 @@
       "scraped_at": "2026-07-26"
     },
     {
+      "id": "tt_7704337178926664982",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@aep.lyxx/video/7704337178926664982",
+      "caption": "Syllab Tools Is Out 🔥 / You Can Get It In My Bio ;). / #aftereffect #edits #extension #script ##fyp #viral",
+      "hook": "Syllab Tools Is Out 🔥 / You Can Get It In My Bio ;)",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "aep.lyxx",
+      "views": 5890,
+      "likes": 633,
+      "comments": 67,
+      "shares": 58,
+      "thumbnail": "",
+      "hashtags": [
+        "aftereffect",
+        "edits",
+        "extension",
+        "script",
+        "fyp",
+        "viral",
+        "appextension"
+      ],
+      "created_at": "2026-11-04",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7493117462137867528",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@artzenmedia/video/7493117462137867528",
@@ -22582,31 +23228,6 @@
       "scraped_at": "2026-07-28"
     },
     {
-      "id": "tt_7417892760025419038",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@getquibble.com/video/7417892760025419038",
-      "caption": "The best ai app for college assignments #ai #app #college #homework #lifehacks ",
-      "hook": "The best ai app for college assignments #ai #app #college #homework #lifehacks",
-      "hook_label": "OTHER",
-      "has_product": true,
-      "author": "getquibble.com",
-      "views": 5665,
-      "likes": 30,
-      "comments": 1,
-      "shares": 1,
-      "thumbnail": "",
-      "hashtags": [
-        "ai",
-        "app",
-        "college",
-        "homework",
-        "lifehacks",
-        "appextension"
-      ],
-      "created_at": "2024-09-23",
-      "scraped_at": "2026-11-15"
-    },
-    {
       "id": "tt_7652381227688725767",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@wizardftb1/video/7652381227688725767",
@@ -22687,6 +23308,31 @@
       ],
       "created_at": "2026-07-22",
       "scraped_at": "2026-07-23"
+    },
+    {
+      "id": "tt_7696096412194458901",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@zropng/video/7696096412194458901",
+      "caption": "Part 1 | Useful Chrome extensions you actually need in 2026 🖥️⚡\n\n✨ Zero ads / No sign-up required / 0% RAM lag\n\n#chromeextensions #techhacks #productivityapps #desksetup #GamingSetup",
+      "hook": "Part 1 | Useful Chrome extensions you actually need in 2026 🖥️⚡",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "zropng",
+      "views": 5598,
+      "likes": 92,
+      "comments": 7,
+      "shares": 5,
+      "thumbnail": "",
+      "hashtags": [
+        "chromeextensions",
+        "techhacks",
+        "productivityapps",
+        "desksetup",
+        "GamingSetup",
+        "appextension"
+      ],
+      "created_at": "2026-10-13",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7648093313441991967",
@@ -24136,6 +24782,30 @@
       "scraped_at": "2026-09-15"
     },
     {
+      "id": "tt_7677971040898764045",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@youraveragetechbro/video/7677971040898764045",
+      "caption": "I gotta admit that these days as a software engineer, I am reviewing the code less and less as AI writes more and more of the code. Our jobs are changing and I’m still involved technically from more of a design and an architecture standpoint, but in terms of nitty-gritty code reviewing, understanding every single line that’s being added or deleted or modified, I’m definitely much higher level now. It feels a little weird because it feels like everything that I’ve learned up until this point is kind of going to waste, but at the same time, maybe this is just a new era and it’s time to adapt. #s",
+      "hook": "I gotta admit that these days as a software engineer, I am reviewing the code less and less as AI writes more and more of the code",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "youraveragetechbro",
+      "views": 3700,
+      "likes": 148,
+      "comments": 6,
+      "shares": 5,
+      "thumbnail": "",
+      "hashtags": [
+        "softwareengineer",
+        "coding",
+        "developer",
+        "programming",
+        "softwarereview"
+      ],
+      "created_at": "2026-08-25",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7470459791282851094",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@aiassist8/video/7470459791282851094",
@@ -24326,6 +24996,26 @@
       "scraped_at": "2026-06-12"
     },
     {
+      "id": "tt_7710842331993312526",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@isaacdyor/video/7710842331993312526",
+      "caption": "software factory",
+      "hook": "software factory",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "isaacdyor",
+      "views": 3510,
+      "likes": 148,
+      "comments": 13,
+      "shares": 28,
+      "thumbnail": "",
+      "hashtags": [
+        "softwarereview"
+      ],
+      "created_at": "2026-11-22",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7678821335627287821",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@edtechnerds/video/7678821335627287821",
@@ -24400,6 +25090,31 @@
       ],
       "created_at": "2026-07-07",
       "scraped_at": "2026-07-27"
+    },
+    {
+      "id": "tt_7628719865007852831",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@secretcommissiondiary/video/7628719865007852831",
+      "caption": "I get sooo many DMs and questions about @viral Vue so here’s a quick breakdown of my top 3 ways that I use their software. This is just scratching the surface, there’s so much more and I highly recommend trying it out to save you time and earn you more on your amazon product reviews! \n\n#amazonreviewprogram #amazoninfluencerprogram #sidehustleideas #viralvue #amazonreviews ",
+      "hook": "I get sooo many DMs and questions about @viral Vue so here’s a quick breakdown of my top 3 ways that I use their software",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "secretcommissiondiary",
+      "views": 3428,
+      "likes": 215,
+      "comments": 47,
+      "shares": 16,
+      "thumbnail": "",
+      "hashtags": [
+        "amazonreviewprogram",
+        "amazoninfluencerprogram",
+        "sidehustleideas",
+        "viralvue",
+        "amazonreviews",
+        "softwarereview"
+      ],
+      "created_at": "2026-04-14",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7623832874994634017",
@@ -24703,6 +25418,26 @@
       "scraped_at": "2026-07-02"
     },
     {
+      "id": "tt_7691746435326332191",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@realrichflipz/video/7691746435326332191",
+      "caption": "Google NFC Review Card Software🤝 ",
+      "hook": "Google NFC Review Card Software🤝",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "realrichflipz",
+      "views": 3139,
+      "likes": 61,
+      "comments": 3,
+      "shares": 9,
+      "thumbnail": "",
+      "hashtags": [
+        "softwarereview"
+      ],
+      "created_at": "2026-10-01",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7252424770757725486",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@sooorenoooren/video/7252424770757725486",
@@ -24827,29 +25562,29 @@
       "scraped_at": "2026-06-27"
     },
     {
-      "id": "tt_7628719865007852831",
+      "id": "tt_7674964744628997398",
       "platform": "tiktok",
-      "url": "https://www.tiktok.com/@secretcommissiondiary/video/7628719865007852831",
-      "caption": "I get sooo many DMs and questions about @viral Vue so here’s a quick breakdown of my top 3 ways that I use their software. This is just scratching the surface, there’s so much more and I highly recommend trying it out to save you time and earn you more on your amazon product reviews! \n\n#amazonreviewprogram #amazoninfluencerprogram #sidehustleideas #viralvue #amazonreviews ",
-      "hook": "I get sooo many DMs and questions about @viral Vue so here’s a quick breakdown of my top 3 ways that I use their software",
+      "url": "https://www.tiktok.com/@hmaweb/video/7674964744628997398",
+      "caption": "Want to build full apps with AI — for free — right inside VS Code? In this tutorial, I'll show you how to set up Cline, a powerful open-source AI coding agent extension, and connect it to DeepSeek V4 Flash completely free, with no API key, no billing setup, and no subscription required.\n\nWe'll go step by step: installing Cline, signing in with a free account, selecting the DeepSeek V4 Flash model, and then putting it to work on a real project — a fully functional Invoice Generator app that creates invoices, auto-calculates totals, and exports everything as a downloadable PDF.\n\nYou'll see the e",
+      "hook": "Want to build full apps with AI — for free — right inside VS Code",
       "hook_label": "OTHER",
       "has_product": true,
-      "author": "secretcommissiondiary",
-      "views": 3038,
-      "likes": 197,
-      "comments": 43,
-      "shares": 15,
+      "author": "hmaweb",
+      "views": 3021,
+      "likes": 61,
+      "comments": 2,
+      "shares": 7,
       "thumbnail": "",
       "hashtags": [
-        "amazonreviewprogram",
-        "amazoninfluencerprogram",
-        "sidehustleideas",
-        "viralvue",
-        "amazonreviews",
-        "softwarereview"
+        "deepseek",
+        "cline",
+        "vscode",
+        "aicoding",
+        "freeaitools",
+        "appextension"
       ],
-      "created_at": "2026-04-14",
-      "scraped_at": "2026-10-15"
+      "created_at": "2026-08-17",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7529187247992769794",
@@ -24959,6 +25694,31 @@
       "scraped_at": "2026-09-15"
     },
     {
+      "id": "tt_7709127064686808342",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@aitoolvaultly/video/7709127064686808342",
+      "caption": "20 AI Chrome extensions worth trying 🌐🔥\n\nChatGPT, Claude, Gemini, Perplexity, Grammarly, QuillBot, Monica, Sider, Merlin, Glasp, Eightify, Otter, Fireflies, Readwise, Kagi and more. Writing, research, summaries, coding and meeting notes right in your browser.\n\nSave this 📌 Which one are you installing first? 👇\n\n#aitools #chromeextensions #aiextensions #chatgpt #claude ",
+      "hook": "20 AI Chrome extensions worth trying 🌐🔥",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "aitoolvaultly",
+      "views": 2949,
+      "likes": 59,
+      "comments": 2,
+      "shares": 7,
+      "thumbnail": "",
+      "hashtags": [
+        "aitools",
+        "chromeextensions",
+        "aiextensions",
+        "chatgpt",
+        "claude",
+        "appextension"
+      ],
+      "created_at": "2026-11-17",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7159531070738681094",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@recruitinggym/video/7159531070738681094",
@@ -25033,31 +25793,6 @@
         "appextension"
       ],
       "created_at": "2025-06-18",
-      "scraped_at": "2026-11-15"
-    },
-    {
-      "id": "tt_7696096412194458901",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@zropng/video/7696096412194458901",
-      "caption": "Part 1 | Useful Chrome extensions you actually need in 2026 🖥️⚡\n\n✨ Zero ads / No sign-up required / 0% RAM lag\n\n#chromeextensions #techhacks #productivityapps #desksetup #GamingSetup",
-      "hook": "Part 1 | Useful Chrome extensions you actually need in 2026 🖥️⚡",
-      "hook_label": "OTHER",
-      "has_product": true,
-      "author": "zropng",
-      "views": 2914,
-      "likes": 51,
-      "comments": 7,
-      "shares": 3,
-      "thumbnail": "",
-      "hashtags": [
-        "chromeextensions",
-        "techhacks",
-        "productivityapps",
-        "desksetup",
-        "GamingSetup",
-        "appextension"
-      ],
-      "created_at": "2026-10-13",
       "scraped_at": "2026-11-15"
     },
     {
@@ -25466,6 +26201,27 @@
       "scraped_at": "2026-07-14"
     },
     {
+      "id": "tt_7705062084580609300",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@cubesites/video/7705062084580609300",
+      "caption": "This Chrome extension uses AI to answer homework questions directly on your learning platform without uploading files.\nFollow for more useful sites.\n#aitools #students #homework",
+      "hook": "This Chrome extension uses AI to answer homework questions directly on your learning platform without uploading files",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "cubesites",
+      "views": 2648,
+      "likes": 81,
+      "comments": 4,
+      "shares": 13,
+      "thumbnail": "",
+      "hashtags": [
+        "homework",
+        "appextension"
+      ],
+      "created_at": "2026-11-06",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7642396605953461524",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@wamiori/video/7642396605953461524",
@@ -25831,6 +26587,35 @@
       "scraped_at": "2026-06-08"
     },
     {
+      "id": "tt_7498120540608023830",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@ofthedayapp/video/7498120540608023830",
+      "caption": "Instead of doom scrolling learning something cool with my new app Of the day:new daily learning #fyp #app #learning #learnontiktok #apps #help #apple #booktok #movietok ",
+      "hook": "Instead of doom scrolling learning something cool with my new app Of the day:new daily learning #fyp #app #learning #learnontiktok #apps #help #apple #booktok #movietok",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "ofthedayapp",
+      "views": 2445,
+      "likes": 105,
+      "comments": 13,
+      "shares": 0,
+      "thumbnail": "",
+      "hashtags": [
+        "fyp",
+        "app",
+        "learning",
+        "learnontiktok",
+        "apps",
+        "help",
+        "apple",
+        "booktok",
+        "movietok",
+        "appoftheday"
+      ],
+      "created_at": "2025-04-27",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7645818277754670349",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@itskaitlyngilbride/video/7645818277754670349",
@@ -25976,35 +26761,6 @@
       ],
       "created_at": "2026-06-22",
       "scraped_at": "2026-06-24"
-    },
-    {
-      "id": "tt_7498120540608023830",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@ofthedayapp/video/7498120540608023830",
-      "caption": "Instead of doom scrolling learning something cool with my new app Of the day:new daily learning #fyp #app #learning #learnontiktok #apps #help #apple #booktok #movietok ",
-      "hook": "Instead of doom scrolling learning something cool with my new app Of the day:new daily learning #fyp #app #learning #learnontiktok #apps #help #apple #booktok #movietok",
-      "hook_label": "OTHER",
-      "has_product": true,
-      "author": "ofthedayapp",
-      "views": 2393,
-      "likes": 103,
-      "comments": 13,
-      "shares": 0,
-      "thumbnail": "",
-      "hashtags": [
-        "fyp",
-        "app",
-        "learning",
-        "learnontiktok",
-        "apps",
-        "help",
-        "apple",
-        "booktok",
-        "movietok",
-        "appoftheday"
-      ],
-      "created_at": "2025-04-27",
-      "scraped_at": "2026-11-15"
     },
     {
       "id": "tt_7654227058066836744",
@@ -27329,6 +28085,26 @@
       "scraped_at": "2026-09-15"
     },
     {
+      "id": "tt_7718886998672477453",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@drtylertarver/video/7718886998672477453",
+      "caption": "How to see what students are actually doing the work! 🙌\n\nFree Google Chrome extension called Revision History! Rewind a Doc or Slide and see who did what!\n\nTeachers, how might you use this? ",
+      "hook": "How to see what students are actually doing the work",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "drtylertarver",
+      "views": 1799,
+      "likes": 63,
+      "comments": 2,
+      "shares": 7,
+      "thumbnail": "",
+      "hashtags": [
+        "chromextension"
+      ],
+      "created_at": "2026-12-13",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7623461284293446934",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@talbcode/video/7623461284293446934",
@@ -28024,6 +28800,26 @@
       ],
       "created_at": "2026-05-14",
       "scraped_at": "2026-07-26"
+    },
+    {
+      "id": "tt_7682086150483315990",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@subpulseapp/video/7682086150483315990",
+      "caption": "The Top 3 Chrome Extensions— Which one do you prefer? 🧐",
+      "hook": "The Top 3 Chrome Extensions— Which one do you prefer",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "subpulseapp",
+      "views": 1542,
+      "likes": 20,
+      "comments": 1,
+      "shares": 3,
+      "thumbnail": "",
+      "hashtags": [
+        "chromextension"
+      ],
+      "created_at": "2026-09-05",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7662090072640015646",
@@ -29843,6 +30639,31 @@
       "scraped_at": "2026-08-15"
     },
     {
+      "id": "tt_7670465379201781006",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@ivydailylog/video/7670465379201781006",
+      "caption": "Soft unrushed morning routine! I lay out my whole day on the To Do app. No strict productivity pressure, just gentle planning for real, messy days. \n#ThatGirlRoutine #MorningVibes #ToDoApp #DailyReset #SimpleProductivity",
+      "hook": "Soft unrushed morning routine",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "ivydailylog",
+      "views": 1128,
+      "likes": 24,
+      "comments": 5,
+      "shares": 0,
+      "thumbnail": "",
+      "hashtags": [
+        "thatgirlroutine",
+        "morningvibes",
+        "todoapp",
+        "dailyreset",
+        "simpleproductivity",
+        "appoftheday"
+      ],
+      "created_at": "2026-08-05",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7622152919114075405",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@sophia.designsthings/video/7622152919114075405",
@@ -30412,6 +31233,26 @@
       ],
       "created_at": "2026-05-25",
       "scraped_at": "2026-06-06"
+    },
+    {
+      "id": "tt_7707965784919739670",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@dizzy_otter/video/7707965784919739670",
+      "caption": "Many of our first conversations end with, \"There's already a tool for that\".\nBefore we build anything, we do a 30-minute software review: what you use now, how you actually run things, and whether you need custom software at all.\nSometimes the answer is to buy something off the shelf. Book yours. Link in bio.",
+      "hook": "Many of our first conversations end with, \"There's already a tool for that\"",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "dizzy_otter",
+      "views": 986,
+      "likes": 12,
+      "comments": 0,
+      "shares": 0,
+      "thumbnail": "",
+      "hashtags": [
+        "softwarereview"
+      ],
+      "created_at": "2026-11-14",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7615506783414570261",
@@ -31208,6 +32049,29 @@
       "scraped_at": "2026-11-15"
     },
     {
+      "id": "tt_7703949064945011988",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@appoftheday5/video/7703949064945011988",
+      "caption": "Your whole life can reset in one day. It starts with better questions, not bigger resolutions.\n\nMyHours: Daily Routine Planner helps you plan a day that fits you, focus on what matters, and get a gentle nudge right when you need it. Over 10,000 people already track their routines with it.\n\nDownload on the App Store and Google Play.\n\n#habits  #DailyRoutine #Productivity",
+      "hook": "Your whole life can reset in one day",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "appoftheday5",
+      "views": 876,
+      "likes": 23,
+      "comments": 0,
+      "shares": 0,
+      "thumbnail": "",
+      "hashtags": [
+        "habits",
+        "dailyroutine",
+        "productivity",
+        "appoftheday"
+      ],
+      "created_at": "2026-11-03",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7620790852532686112",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@sonny.sangha/video/7620790852532686112",
@@ -31518,6 +32382,52 @@
       "scraped_at": "2026-06-06"
     },
     {
+      "id": "tt_7682902236074216735",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@callmeclub/video/7682902236074216735",
+      "caption": "Replying to @Morgan Hafeman ShopMy’s Safari extension is another great feature they have created to make linking very easy. Let me know if you end up trying the safari extension! Follow for more ShopMy tips ✨ #shopmy #influencermarketing #affiliatemarketingtips #shopmytips #contentcreation ",
+      "hook": "Replying to @Morgan Hafeman ShopMy’s Safari extension is another great feature they have created to make linking very easy",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "callmeclub",
+      "views": 838,
+      "likes": 47,
+      "comments": 6,
+      "shares": 6,
+      "thumbnail": "",
+      "hashtags": [
+        "shopmy",
+        "influencermarketing",
+        "affiliatemarketingtips",
+        "shopmytips",
+        "contentcreation",
+        "appextension"
+      ],
+      "created_at": "2026-09-07",
+      "scraped_at": "2026-12-15"
+    },
+    {
+      "id": "tt_7714899314677452062",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@rajistics/video/7714899314677452062",
+      "caption": "Start with Jira to PR, code review, and QA. Stitch them together and you’ve got a software factory.\nNext think about how it’s going to evolve, how you will measure its productivity, and remember to stay flexible. #tiktoktechcontest ",
+      "hook": "Start with Jira to PR, code review, and QA",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "rajistics",
+      "views": 836,
+      "likes": 39,
+      "comments": 1,
+      "shares": 2,
+      "thumbnail": "",
+      "hashtags": [
+        "tiktoktechcontest",
+        "softwarereview"
+      ],
+      "created_at": "2026-12-03",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7689613245962816786",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@jack_gpt_/video/7689613245962816786",
@@ -31590,26 +32500,6 @@
       ],
       "created_at": "2026-06-20",
       "scraped_at": "2026-06-22"
-    },
-    {
-      "id": "tt_7691746435326332191",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@realrichflipz/video/7691746435326332191",
-      "caption": "Google NFC Review Card Software🤝 ",
-      "hook": "Google NFC Review Card Software🤝",
-      "hook_label": "OTHER",
-      "has_product": true,
-      "author": "realrichflipz",
-      "views": 816,
-      "likes": 22,
-      "comments": 0,
-      "shares": 1,
-      "thumbnail": "",
-      "hashtags": [
-        "softwarereview"
-      ],
-      "created_at": "2026-10-01",
-      "scraped_at": "2026-10-15"
     },
     {
       "id": "tt_7660265488613690656",
@@ -32164,6 +33054,31 @@
       "scraped_at": "2026-07-30"
     },
     {
+      "id": "tt_7714512852047940894",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@ai.withaustin/video/7714512852047940894",
+      "caption": "4 free Chrome extensions for ADHD 😳👇\n\nFirst, OneTab is for the forty tabs you’re scared to close. One click turns all of them into a single list, and it frees up to 95% of the memory they were using.\n\nSaner is for the thing you found and know you’ll lose. A note sits in a side panel that follows you to every tab, so you can capture ideas right away. Later, you can ask to find them.\n\nUnhook is for the YouTube video that turns into two hours. It hides the recommendations, the Shorts and the comments, so you only see the video you came for.\n\nAnd Read Aloud is for the article you’ve opened five ",
+      "hook": "4 free Chrome extensions for ADHD 😳👇",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "ai.withaustin",
+      "views": 754,
+      "likes": 31,
+      "comments": 0,
+      "shares": 4,
+      "thumbnail": "",
+      "hashtags": [
+        "aiagents",
+        "aiapp",
+        "aiassistant",
+        "chromeextension",
+        "adhdtools",
+        "appextension"
+      ],
+      "created_at": "2026-12-02",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7650028744463305991",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@ultimatewebscraper/video/7650028744463305991",
@@ -32694,7 +33609,7 @@
         "softwarereview"
       ],
       "created_at": "2026-05-13",
-      "scraped_at": "2026-11-15"
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7587477068535893278",
@@ -32720,6 +33635,31 @@
       ],
       "created_at": "2025-12-24",
       "scraped_at": "2026-07-30"
+    },
+    {
+      "id": "tt_7713803495874268429",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@popeskasounds/video/7713803495874268429",
+      "caption": "Honestly, I wouldn’t be that salty about this if Rys Up Audio offered some kind of refund. Software is hard and bugs happen. But the fact that the plugin completely does not work and is clearly just low-effort vibe code that wasn’t even tested thoroughly, I can’t help but feel scammed. I also found having to download a whole desktop hub application to be way too much hassle, and just seems like a way to try to push you into buying more. Sorry Rys Up, not a fan of this work! #producer #musicproducer #ableton #flstudio #musicproduction ",
+      "hook": "Honestly, I wouldn’t be that salty about this if Rys Up Audio offered some kind of refund",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "popeskasounds",
+      "views": 687,
+      "likes": 15,
+      "comments": 9,
+      "shares": 1,
+      "thumbnail": "",
+      "hashtags": [
+        "producer",
+        "musicproducer",
+        "ableton",
+        "flstudio",
+        "musicproduction",
+        "softwarereview"
+      ],
+      "created_at": "2026-11-30",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7664721578428501278",
@@ -33943,7 +34883,7 @@
       "hook_label": "OTHER",
       "has_product": true,
       "author": "efficientapp",
-      "views": 536,
+      "views": 542,
       "likes": 12,
       "comments": 0,
       "shares": 0,
@@ -33956,7 +34896,7 @@
         "softwarereview"
       ],
       "created_at": "2026-04-16",
-      "scraped_at": "2026-10-15"
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7644993570327448835",
@@ -34419,6 +35359,31 @@
       "scraped_at": "2026-05-30"
     },
     {
+      "id": "tt_7702214175954570509",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@tailormadetech/video/7702214175954570509",
+      "caption": "iOS 27 Features Part 59: Make Your Own Extension #apple #ios27 #ios27features #ios27update #ios27tricks ",
+      "hook": "iOS 27 Features Part 59: Make Your Own Extension #apple #ios27 #ios27features #ios27update #ios27tricks",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "tailormadetech",
+      "views": 481,
+      "likes": 7,
+      "comments": 2,
+      "shares": 0,
+      "thumbnail": "",
+      "hashtags": [
+        "apple",
+        "ios27",
+        "ios27features",
+        "ios27update",
+        "ios27tricks",
+        "appextension"
+      ],
+      "created_at": "2026-10-29",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7659943691372563742",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@boiiwndr/video/7659943691372563742",
@@ -34626,6 +35591,32 @@
       ],
       "created_at": "2026-09-12",
       "scraped_at": "2026-09-15"
+    },
+    {
+      "id": "tt_7717313393215999245",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@2kogolpz/video/7717313393215999245",
+      "caption": "Review iPhone privacy settings for Safari extensions and ChatGPT app permissions, including photo, microphone, and camera access. The video discusses limiting photo access to help protect personal data. #iPhonePrivacy #SafariExtensions #ChatGPTSettings #AppPermissions #PhotoAccess #DataPrivacy",
+      "hook": "Review iPhone privacy settings for Safari extensions and ChatGPT app permissions, including photo, microphone, and camera access",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "2kogolpz",
+      "views": 451,
+      "likes": 11,
+      "comments": 0,
+      "shares": 4,
+      "thumbnail": "",
+      "hashtags": [
+        "iphoneprivacy",
+        "safariextensions",
+        "chatgptsettings",
+        "apppermissions",
+        "photoaccess",
+        "dataprivacy",
+        "appextension"
+      ],
+      "created_at": "2026-12-09",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7661052304577154318",
@@ -37256,6 +38247,32 @@
       "scraped_at": "2026-06-15"
     },
     {
+      "id": "tt_7688505954475855126",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@ai_scouter/video/7688505954475855126",
+      "caption": "Ninety percent of software review sites are paid affiliate lies. 90% of software review sites are paid affiliate rankings. AI Scouter stress-tests tools with multi-agent pipelines under real load and publishes real pricing, real limits and zero pay-to-play rankings at tryus.me.\nTry it: tryus.me\n#aiscouter #saas #aitools #softwarereviews #ai #techhacks",
+      "hook": "Ninety percent of software review sites are paid affiliate lies",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "ai_scouter",
+      "views": 245,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "thumbnail": "",
+      "hashtags": [
+        "aiscouter",
+        "saas",
+        "aitools",
+        "softwarereviews",
+        "ai",
+        "techhacks",
+        "softwarereview"
+      ],
+      "created_at": "2026-09-22",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7651212085715537175",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@jakegibbs.fndr/video/7651212085715537175",
@@ -37277,32 +38294,6 @@
       ],
       "created_at": "2026-06-14",
       "scraped_at": "2026-06-16"
-    },
-    {
-      "id": "tt_7688505954475855126",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@ai_scouter/video/7688505954475855126",
-      "caption": "Ninety percent of software review sites are paid affiliate lies. 90% of software review sites are paid affiliate rankings. AI Scouter stress-tests tools with multi-agent pipelines under real load and publishes real pricing, real limits and zero pay-to-play rankings at tryus.me.\nTry it: tryus.me\n#aiscouter #saas #aitools #softwarereviews #ai #techhacks",
-      "hook": "Ninety percent of software review sites are paid affiliate lies",
-      "hook_label": "OTHER",
-      "has_product": true,
-      "author": "ai_scouter",
-      "views": 242,
-      "likes": 1,
-      "comments": 0,
-      "shares": 0,
-      "thumbnail": "",
-      "hashtags": [
-        "aiscouter",
-        "saas",
-        "aitools",
-        "softwarereviews",
-        "ai",
-        "techhacks",
-        "softwarereview"
-      ],
-      "created_at": "2026-09-22",
-      "scraped_at": "2026-10-15"
     },
     {
       "id": "tt_7643892860189723926",
@@ -37631,6 +38622,31 @@
       ],
       "created_at": "2020-09-14",
       "scraped_at": "2026-11-15"
+    },
+    {
+      "id": "tt_7715124317071084839",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@olly.rosewell/video/7715124317071084839",
+      "caption": "A Chrome extension can get your SaaS found for a one time $5 fee.\n\nThe Chrome Web Store is its own search engine, so build a tiny free extension that does one useful thing, write the listing around what people actually type, and link it back to your main product.\n\n- Build a tiny free extension\n- Make it useful on its own\n- Connect it to your product\n- Write the listing for search\n- Ask early users for reviews\n\nComment ‘SaaS’ & I’ll send you a link to my free 100-page guide to building a profitable SaaS product :)\n\n#saas #startup #software #entrepreneur #buildinpublic",
+      "hook": "A Chrome extension can get your SaaS found for a one time $5 fee",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "olly.rosewell",
+      "views": 227,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "thumbnail": "",
+      "hashtags": [
+        "saas",
+        "startup",
+        "software",
+        "entrepreneur",
+        "buildinpublic",
+        "appextension"
+      ],
+      "created_at": "2026-12-03",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7657035055138655519",
@@ -39553,7 +40569,7 @@
         "softwarereview"
       ],
       "created_at": "2025-11-04",
-      "scraped_at": "2026-09-15"
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7627468800404802829",
@@ -40223,6 +41239,26 @@
       ],
       "created_at": "2026-10-15",
       "scraped_at": "2026-10-15"
+    },
+    {
+      "id": "tt_7705804547096153357",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@brandontek97/video/7705804547096153357",
+      "caption": "AI FOR SOFTWARE REVIEW 💯📊 ",
+      "hook": "AI FOR SOFTWARE REVIEW 💯📊",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "brandontek97",
+      "views": 97,
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "thumbnail": "",
+      "hashtags": [
+        "softwarereview"
+      ],
+      "created_at": "2026-11-08",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7644680829133704478",
@@ -41103,6 +42139,33 @@
       "scraped_at": "2026-08-15"
     },
     {
+      "id": "tt_7699325874327293197",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@fieldservicesoftware/video/7699325874327293197",
+      "caption": "Caption: Jobber is great software. Just not for everyone. Who should skip it - full review on YouTube (link in bio).\nTags: #jobber#lawncare#hvac#plumberwork#smallbuisnessowner#bluecollar#smallbusiness \nhttps://www.youtube.com/@fieldservicesoftware",
+      "hook": "Caption: Jobber is great software",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "fieldservicesoftware",
+      "views": 68,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "thumbnail": "",
+      "hashtags": [
+        "jobber",
+        "lawncare",
+        "hvac",
+        "plumberwork",
+        "smallbuisnessowner",
+        "bluecollar",
+        "smallbusiness",
+        "softwarereview"
+      ],
+      "created_at": "2026-10-22",
+      "scraped_at": "2026-12-15"
+    },
+    {
       "id": "tt_7708049439067344158",
       "platform": "tiktok",
       "url": "https://www.tiktok.com/@onetapsave/video/7708049439067344158",
@@ -41121,6 +42184,27 @@
       ],
       "created_at": "2026-11-14",
       "scraped_at": "2026-11-15"
+    },
+    {
+      "id": "tt_7706570579867946253",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@mdmd.reviews/video/7706570579867946253",
+      "caption": "Is_CreateCut.ai_Worth_It__AI_Video_Editing_Tested!\n\nTrying out the new CreateCut.ai to see if it’s actually worth it for creators! Is this the ultimate AI video editor for cutting silence and fast editing? Watch my full test! 👇\n\nIn this short video editing software review, I test CreateCut’s automatic cuts, silent-gap removal, and workflow speed to see if it lives up to the hype. If you want to speed up your video editing with AI, this might be the game changer you need.\n\n#CreateCutAI #AIVideoEditor #VideoEditing #CreateCut #ContentCreatorTools #Shorts #Vid\n\n🔥For more from Dale of MDMD Revie",
+      "hook": "Is_CreateCut",
+      "hook_label": "OTHER",
+      "has_product": true,
+      "author": "mdmd.reviews",
+      "views": 62,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "thumbnail": "",
+      "hashtags": [
+        "createcu",
+        "softwarereview"
+      ],
+      "created_at": "2026-11-10",
+      "scraped_at": "2026-12-15"
     },
     {
       "id": "tt_7643858018676919582",
